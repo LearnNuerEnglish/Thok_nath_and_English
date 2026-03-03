@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuer Language Lesson</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #7c3aed;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff 0%, #f1f5f9 100%);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #64748b;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 6px solid var(--secondary);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            text-align: left;
+            background: #f1f5f9;
+            padding: 12px;
+            border-radius: 8px 8px 0 0;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .nuer-word {
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 2px 8px;
+            border-radius: 12px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #94a3b8;
+            margin-top: 20px;
+        }
+
+        /* Animation */
+        .card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>📖 Nuer (Thok Nath)</h1>
+        <p class="subtitle">Bilingual Command Lessons: Singular & Plural</p>
+    </header>
+
+    <div class="card">
+        <h2>🚀 Movement Commands</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>English</th>
+                    <th>Singular (sg.)</th>
+                    <th>Plural (pl.)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Come</td>
+                    <td><span class="nuer-word">Bër</span></td>
+                    <td><span class="nuer-word">Bia</span></td>
+                </tr>
+                <tr>
+                    <td>Go</td>
+                    <td><span class="nuer-word">Wër</span></td>
+                    <td><span class="nuer-word">Wia</span></td>
+                </tr>
+                <tr>
+                    <td>Sit down</td>
+                    <td><span class="nuer-word">Nyuri̱</span></td>
+                    <td><span class="nuer-word">Nyuɔ̱rɛ</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card" style="border-left-color: #ef4444;">
+        <h2 style="color: #ef4444;">🛑 Negative Commands</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>English</th>
+                    <th>Singular (sg.)</th>
+                    <th>Plural (pl.)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Do not come</td>
+                    <td><span class="nuer-word">/Cu bëë</span></td>
+                    <td><span class="nuer-word">/Cuarɛ bëë</span></td>
+                </tr>
+                <tr>
+                    <td>Do not go</td>
+                    <td><span class="nuer-word">/Cu wä</span></td>
+                    <td><span class="nuer-word">/Cuarɛ wɔ̱</span></td>
+                </tr>
+                <tr>
+                    <td>Do not sit</td>
+                    <td><span class="nuer-word">/Cu nyuur</span></td>
+                    <td><span class="nuer-word">/Cuarɛ nyuur</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        © 2024 Bilingual Nuer-English Education | Created for GitHub Pages
+    </div>
+</div>
+
+</body>
+</html>
